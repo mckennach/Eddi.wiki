@@ -29,9 +29,15 @@ Admin: https://eddi-soap.myshopify.com/admin
 
 1. Material > Add Block
 2. Material
-  - Add Image with width of 1200px. **Use one of the existing images as a guide.**
+  - Add Image with width of `1200px`. **Use one of the existing images as a guide.**
   - I did it this way so the shadows would display properly
-3. Material Descriptor will then follow this image. *If you *
+3. Material Descriptor will then follow this image. *If you add it before the correct image, it will show up there*
+4. Make sure to align the dot with the Coordinate Slider. Should be able to see where it will be located.
+
+
+Template Image:
+![alt text](https://cdn.shopify.com/s/files/1/0545/0137/6193/files/Untitled-3_1200x800_f05a9cb1-520b-41f8-9fb5-8cc05dc1c807_1200x800.png?v=1627337643 "Refill Content")
+
 
 
 
@@ -152,4 +158,3 @@ This way, the sorting function will be able to create the custom bundles.
 - https://www.webgility.com/integrations/shopify,
 - https://apps.shopify.com/ecc-quickbooks-integration-for-shopify?surface_detail=quickbooks&surface_inter_position=1&surface_intra_position=5&surface_type=search or
 - https://apps.shopify.com/ecc-cloud-quickbooks-online-integration?surface_detail=quickbooks&surface_inter_position=1&surface_intra_position=11&surface_type=search
-
